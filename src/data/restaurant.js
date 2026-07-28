@@ -6,6 +6,8 @@ export const brand = {
   hours: '매일 11:30 – 22:00 (라스트오더 21:30)',
 }
 
+
+
 export const menuCategories = [
   {
     id: 'grill',
