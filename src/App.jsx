@@ -8,6 +8,8 @@ import Locations from './components/Locations'
 import Signature from './components/Signature'
 import Footer from './components/Footer'
 
+
+
 export default function App() {
   useEffect(() => {
     AOS.init({
